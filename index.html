@@ -237,11 +237,10 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
 <p id="rMed" hidden style="margin:20px 0 0;font-size:16px;line-height:1.5;color:rgba(244,241,236,.92)">El alcance y los límites de este servicio dependen de tus necesidades y de los requerimientos de tu especialidad. Necesitamos evaluarlo contigo antes de darte un precio.</p>
 <p class="rcasa" id="rCasa" hidden>En casas y locales comerciales conversamos 10 minutos contigo antes de partir, para revisar lo que tu local necesita.</p>
 <form class="send" id="cotForm" novalidate>
-<label id="cotLab">Envíame esta cotización con los detalles del servicio</label>
-<div class="two"><input id="cotMail" type="email" autocomplete="email" inputmode="email" placeholder="Tu correo" aria-label="Tu correo"><input id="cotTel" type="tel" autocomplete="tel" inputmode="tel" placeholder="Tu WhatsApp" aria-label="Tu WhatsApp"></div>
-<button class="btn lt" type="submit" id="cotBtn">Enviarme la cotización</button>
+<label id="cotLab">Recibe esta cotización con los detalles del servicio</label>
+<button class="btn lt" type="submit" id="cotBtn">Enviar mi cotización por WhatsApp</button>
 <p class="msg" id="cotMsg" role="status"></p>
-<p class="mini">Basta con uno de los dos. Los usamos solo para responderte.</p>
+<p class="mini">Se abre WhatsApp con tu cotización ya escrita. Solo aprietas enviar y te respondemos con los detalles.</p>
 </form>
 </div>
 </div>
@@ -467,10 +466,17 @@ document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{
 }));
 $('cotForm').addEventListener('submit',e=>{
  e.preventDefault();
- const m=$('cotMail').value.trim(),t=$('cotTel').value.replace(/\D/g,'');
- const okM=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m),okT=t.length>=8;
- if(!okM&&!okT){$('cotMsg').textContent='Escribe tu correo o tu WhatsApp para enviártela.';return;}
- $('cotMsg').textContent='Borrador: el envío se conecta al publicar el sitio.';
+ const sel=g=>{const f=document.querySelector('.opts[data-g="'+g+'"]');const x=f&&f.closest('fieldset');if(!x||x.hidden||x.offsetParent===null)return '';const b=f.querySelector('button[aria-pressed="true"]');return b?b.textContent.trim():''};
+ const lines=['Hola, coticé en la web:'];
+ const t=sel('tipo'),sa=sel('salas'),lo=sel('local'),lu=sel('lugar');
+ if(t)lines.push('Tipo: '+t);
+ if(sa)lines.push(($('lSalas').textContent.replace(/^\d+\.\s*/,''))+': '+sa);
+ if(lo)lines.push('Local: '+lo);
+ if(lu)lines.push('Ubicación: '+lu);
+ lines.push('Valor: '+$('rPrice').textContent+' '+$('rTax').textContent);
+ lines.push('Me gustaría recibir la cotización con los detalles del servicio.');
+ window.open('https://wa.me/56964313265?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+ $('cotMsg').textContent='Se abrió WhatsApp con tu cotización. Si no se abrió, escríbenos al +56 9 6431 3265.';
 });
 calc();
 }
