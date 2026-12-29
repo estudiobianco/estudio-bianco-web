@@ -336,6 +336,27 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
 <div class="wrap gfoot" style="max-width:none;padding-inline:max(5vw,16px)"><p class="cap">Fotografías de proyectos terminados del estudio.</p><a class="btn ln" href="https://www.instagram.com/estudio_bianco/" target="_blank" rel="noopener">Ver más en Instagram</a></div>
 </section>
 <script>{const c=document.getElementById('car');const go=d=>c.scrollBy({left:d*c.clientWidth*.86,behavior:'smooth'});document.getElementById('gPrev').addEventListener('click',()=>go(-1));document.getElementById('gNext').addEventListener('click',()=>go(1));c.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});}</script>
+<style>
+.proz{background:var(--lino)}
+.proz .lead2{color:var(--ink2);max-width:52ch;margin-top:10px;font-size:16px}
+.car.c2 figure{aspect-ratio:4/3;background:#fff;border:1px solid var(--rule)}
+.car.c2 figure.dw img{object-fit:contain;padding:14px;background:#fff}
+.car.c2 figure.dw figcaption{background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.96) 45%);color:var(--ink)}
+@media(max-width:860px){.car.c2 figure{aspect-ratio:4/3}.proz .lead2{font-size:14.5px}}
+</style>
+<section class="band proz" id="proceso-diseno" style="padding-inline:0"><div class="wrap" style="max-width:none;padding-inline:max(5vw,16px)">
+<div class="ghead"><div><h2>Proceso de diseño</h2><p class="lead2">Una muestra de lo que recibes: plantas, láminas de muebles, isométricas y renders referenciales. El proyecto completo incluye más planos y láminas.</p></div><div class="gnav"><button type="button" id="g2Prev" aria-label="Imagen anterior">←</button><button type="button" id="g2Next" aria-label="Imagen siguiente">→</button></div></div></div>
+<div class="car c2" id="car2" tabindex="0" aria-label="Galería del proceso de diseño">
+<figure class="dw"><img src="fotos/p01-planta.jpg" alt="Planta de distribución de una clínica dental con boxes, esterilización y baños" loading="lazy"><figcaption><b>Planta de distribución</b></figcaption></figure>
+<figure class="dw"><img src="fotos/p02-lamina-mueble.jpg" alt="Lámina con elevación y planta acotadas de un mueble clínico" loading="lazy"><figcaption><b>Lámina de mueble a medida</b></figcaption></figure>
+<figure class="dw"><img src="fotos/p03-isometrica.jpg" alt="Isométrica del mueble de esterilización con puertas abiertas" loading="lazy"><figcaption><b>Isométrica</b></figcaption></figure>
+<figure class=""><img src="fotos/p04-render-box.jpg" alt="Render de box dental con muebles verde salvia y ventanal" loading="lazy"><figcaption><b>Render referencial</b></figcaption></figure>
+<figure class=""><img src="fotos/p05-render-pasillo.jpg" alt="Render de pasillo con vitrina iluminada y extintor señalizado" loading="lazy"><figcaption><b>Render referencial</b></figcaption></figure>
+<figure class=""><img src="fotos/p06-render-box-salida.jpg" alt="Render de box dental con salida de emergencia señalizada" loading="lazy"><figcaption><b>Render referencial</b></figcaption></figure>
+</div>
+</section>
+<script>{const c=document.getElementById('car2');const go=d=>c.scrollBy({left:d*c.clientWidth*.86,behavior:'smooth'});document.getElementById('g2Prev').addEventListener('click',()=>go(-1));document.getElementById('g2Next').addEventListener('click',()=>go(1));}</script>
+
 
 <style>
 .norm .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:center}
@@ -663,5 +684,11 @@ if(b&&m){
 }
 }
 </script>
+<style>
+.car{scrollbar-width:none;-ms-overflow-style:none}
+.car::-webkit-scrollbar{display:none;height:0}
+#proceso-diseno{padding-top:clamp(28px,4vw,56px)!important;padding-bottom:clamp(20px,3vw,40px)!important}
+#norma{padding-top:clamp(20px,3vw,40px)!important}
+</style>
 </body>
 </html>
