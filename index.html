@@ -33,6 +33,12 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
 .cap{font-size:13px;letter-spacing:.01em;color:var(--ink2)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-464155052"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-464155052');
+</script>
 </head>
 <body>
 
@@ -696,5 +702,17 @@ if(b&&m){
 #proceso-diseno{padding-top:clamp(28px,4vw,56px)!important;padding-bottom:clamp(20px,3vw,40px)!important}
 #norma{padding-top:clamp(20px,3vw,40px)!important}
 </style>
+<script>
+(function(){
+ var SEND='AW-464155052/8H6XCM7879cdEKzjqd0B';
+ function conv(){try{gtag('event','conversion',{'send_to':SEND});}catch(e){}}
+ document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+  var h=a.getAttribute('href')||'';
+  if(/wa\.me|api\.whatsapp|calendar\.app\.google|calendar\.google\.com\/calendar\/appointments|mail\.google\.com|^mailto:/.test(h))conv();
+ },true);
+ var f=document.getElementById('cotForm');if(f)f.addEventListener('submit',conv,true);
+})();
+</script>
 </body>
 </html>
