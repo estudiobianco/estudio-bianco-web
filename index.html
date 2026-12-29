@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diseño online de consultas médicas y dentales | Estudio Bianco</title>
+<meta name="claude:search" content="Sitio web editorial de un estudio de diseño interior especializado en consultas médicas, salas de procedimientos y clínicas dentales, con servicio de diseño online. Fotografías grandes a sangre, titulares serif, bandas de color taupé y celeste petróleo, galería de proyectos y un plano dibujado. Parecido a una revista de interiorismo.">
+<meta name="description" content="Diseño online de consultas médicas y dentales según la norma sanitaria. En 7 días hábiles, desde $800.000 + impuestos, para todo Chile.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&display=swap" rel="stylesheet">
+<style>
+/* VOICE  revista de interiorismo: calma, luz, criterio técnico sin vender
+   IDEA   un número de revista dedicado a la consulta clínica: portada a sangre, páginas de fotos, una lámina técnica
+   PICTURE la recepción fotografiada a sangre, luego galería asimétrica y un plano dibujado
+   COLOUR blanco y lino #F4F1EC; tinta #2A2825; taupé #8B7D6E y café #5C5047 en bandas; celeste petróleo #56808F como banda profunda
+   TYPE   Fraunces 300 grande para titulares, DM Sans 300/400 para texto
+   LAYOUT laptop: foto a pantalla con titular abajo a la izquierda; teléfono: foto alta con el titular encima */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141312);--lino:light-dark(#F4F1EC,#1D1B19);--ink:light-dark(#2A2825,#EEE9E2);--ink2:light-dark(#5B544C,#C4BCB1);--taupe:#8B7D6E;--cafe:#5C5047;--pet:#3F6573;--acc:light-dark(#56808F,#8FB6C4);--rule:light-dark(#DDD6CC,#36322E)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;letter-spacing:-.025em;line-height:1.04;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.6vw,60px)}h3{font-size:24px;font-weight:400}
+p{margin:0}a{color:inherit}img{max-width:100%;display:block}strong,b{font-weight:500}
+.band{padding:clamp(56px,8vw,128px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:400;font-size:16px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.lt{background:#fff;color:#2A2825}
+.btn.ln{background:transparent;color:inherit;border:1px solid currentColor}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.cap{font-size:13px;letter-spacing:.01em;color:var(--ink2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:28px;padding:22px max(5vw,16px);color:#fff}
+.logo{height:36px;width:auto;color:currentColor}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0 0 0 auto;padding:0;font-size:15px;font-weight:400}
+.nav ul a{text-decoration:none;opacity:.9}
+.nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:860px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+.hero{position:relative;min-height:min(100svh,940px);display:grid;align-items:end;color:#fff;background:#2A2825}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,16,.5) 0%,rgba(20,18,16,.3) 30%,rgba(20,18,16,.45) 55%,rgba(20,18,16,.8) 100%)}
+.hero .in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end;padding:0 max(5vw,16px) clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(44px,6.6vw,96px);max-width:13ch}
+.hero h1 em{font-style:italic}
+.hero .side p{font-size:18px;color:rgba(255,255,255,.92);max-width:36ch;margin-bottom:22px}
+.hero .cap{position:absolute;z-index:2;right:max(5vw,16px);top:96px;color:rgba(255,255,255,.85);writing-mode:vertical-rl}
+.hero h1 .eb{display:block;font:500 14px/1.4 "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px;max-width:none}
+.hbtn{display:flex;flex-wrap:wrap;gap:10px}
+.hbtn .btn.ln{border-color:rgba(255,255,255,.7);color:#fff}
+.hf{grid-column:1/-1;list-style:none;margin:8px 0 0;padding:22px 0 0;border-top:1px solid rgba(255,255,255,.45);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.hf b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:clamp(26px,3vw,40px);line-height:1.1;letter-spacing:-.02em}
+.hf span{display:block;margin-top:6px;font-size:15px;color:rgba(255,255,255,.88)}
+@media(max-width:860px){.hero::after{background:linear-gradient(180deg,rgba(20,18,16,.55) 0%,rgba(20,18,16,.5) 35%,rgba(20,18,16,.8) 100%)}.hero .in{padding-top:110px}.hf{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:16px}.hf b{font-size:24px}.hf span{margin-top:2px;font-size:14px}.hbtn .btn{width:100%;justify-content:center;padding:0 16px;font-size:15px}}
+@media(max-width:860px){.hero{min-height:88svh}.hero .in{grid-template-columns:minmax(0,1fr);gap:18px}.hero .cap{display:none}.hero img{object-position:50% 50%}}
+</style>
+<style>
+.burger{display:none}
+@media(max-width:860px){
+ .nav{padding:16px 18px}
+ .nav .logo{height:30px}
+ .nav>.btn{display:none}
+ .burger{display:grid;gap:5px;margin-left:auto;width:44px;height:44px;place-content:center;border:0;background:transparent;cursor:pointer;position:relative;z-index:12}
+ .burger span{display:block;width:24px;height:1.6px;background:#fff;transition:transform .3s,opacity .3s}
+ .burger[aria-expanded=true] span:nth-child(1){transform:translateY(6.6px) rotate(45deg)}
+ .burger[aria-expanded=true] span:nth-child(2){opacity:0}
+ .burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6.6px) rotate(-45deg)}
+ .mnav{position:fixed;inset:0;z-index:11;background:#2A2825;color:#fff;padding:96px 24px 32px;display:flex;flex-direction:column;justify-content:space-between}
+ .mnav[hidden]{display:none}
+ .mnav ul{list-style:none;margin:0;padding:0}
+ .mnav li{border-bottom:1px solid rgba(255,255,255,.15)}
+ .mnav li a{display:block;padding:16px 0;font-family:Fraunces,serif;font-weight:300;font-size:28px;text-decoration:none}
+ .mnav .btn{justify-content:center;width:100%}
+ .nav.open{position:fixed;z-index:13}
+ .nav.open .logo{position:relative;z-index:12}
+}
+</style>
+
+<header class="hero" id="inicio">
+<img src="fotos/portada-baro.jpg" alt="Recepción de clínica con mesón curvo de listones de madera y muro de porcelanato tipo mármol">
+<nav class="nav"><a href="#inicio" aria-label="Estudio Bianco"><svg class="logo" viewBox="0 0 1120 438" role="img" aria-label="Estudio Bianco"><path fill="currentColor" fill-rule="evenodd" d="M350 243 270 432 281 432 295 399 306 376 399 376 425 432 451 432 363 243ZM350 273 352 274 356 282 356 284 370 312 376 327 390 355 390 357 394 364 393 365 311 365 310 364 325 331 327 324 348 275ZM194 243 193 244 193 432 217 432 217 243ZM3 243 3 432 81 432 97 429 108 425 116 420 127 409 131 402 135 388 135 369 129 354 122 346 115 341 100 335 90 333 83 333 78 331 79 330 90 329 104 323 117 311 121 305 124 297 125 285 124 284 124 278 119 266 109 255 95 247 84 244 78 244 77 243ZM27 338 28 337 65 337 82 341 93 347 104 359 109 372 109 379 110 380 109 390 107 397 103 404 94 413 79 420 74 421 28 421 27 420ZM27 255 28 254 67 254 79 257 90 264 98 275 100 282 100 296 98 303 94 310 83 320 68 326 28 326 27 325ZM979 244 960 252 943 264 930 278 919 296 914 310 910 331 911 352 918 376 930 397 944 412 958 422 972 429 985 433 990 433 997 435 1024 435 1025 434 1038 433 1054 428 1068 421 1081 412 1093 400 1101 389 1108 376 1115 355 1116 340 1117 339 1116 325 1110 303 1103 289 1094 276 1083 265 1074 258 1056 248 1051 247 1048 245 1024 240 999 240ZM1003 251 1021 251 1022 252 1032 253 1052 262 1059 267 1072 280 1079 290 1088 311 1091 327 1091 348 1090 349 1089 360 1085 373 1076 390 1068 400 1054 412 1041 419 1023 424 1002 424 992 422 974 414 967 409 955 397 948 387 940 369 936 350 937 318 941 303 952 282 966 267 976 260 989 254ZM767 246 749 254 736 263 721 279 711 297 705 320 704 341 705 342 705 352 708 366 712 378 718 390 729 405 743 417 761 427 781 433 793 434 794 435 832 434 857 427 875 418 890 405 883 398 866 411 852 418 843 421 827 423 826 424 808 424 787 420 775 415 760 405 750 395 741 382 741 380 736 371 731 354 731 347 730 346 731 317 736 300 740 291 750 277 763 265 777 257 792 252 820 251 830 253 847 260 853 264 863 274 867 282 886 282 878 268 868 257 861 252 842 244 829 241 821 241 820 240 798 240 797 241 783 242ZM493 240 493 432 504 432 504 288 506 287 618 398 657 435 657 243 646 243 646 387 644 388ZM856 5 856 173 877 173 877 5ZM658 5 658 173 726 173 727 172 733 172 753 166 773 154 785 142 793 130 800 114 803 99 803 78 802 77 801 67 796 53 786 37 769 21 759 15 744 9 723 5ZM680 15 719 15 737 20 750 27 764 40 769 47 775 59 780 78 780 100 775 120 765 137 753 149 738 158 719 163 680 163 679 162 679 16ZM467 5 467 120 468 121 468 128 470 137 478 153 487 162 496 168 509 173 518 175 526 175 527 176 553 175 566 171 577 165 588 155 594 146 599 133 601 123 601 5 591 5 591 123 588 135 582 146 571 157 562 162 546 166 527 166 519 164 511 160 504 155 496 147 490 136 488 128 488 5ZM286 5 286 17 349 17 350 18 350 173 371 173 371 19 373 17 436 17 436 5ZM2 5 2 173 110 173 111 172 111 161 25 161 23 159 23 90 24 89 98 89 98 79 25 79 23 77 23 19 25 17 111 17 111 5ZM997 5 988 8 967 20 957 29 947 42 940 56 934 80 934 98 939 119 945 132 953 144 965 156 973 162 988 170 1001 174 1014 175 1015 176 1041 175 1060 170 1073 164 1086 155 1103 136 1111 121 1117 100 1117 78 1112 59 1105 45 1098 35 1086 23 1078 17 1063 9 1047 4 1034 3 1033 2 1015 2 1014 3 1007 3ZM1015 12 1040 13 1059 21 1072 31 1079 39 1088 54 1092 65 1095 81 1095 96 1094 97 1094 104 1092 113 1088 124 1079 139 1072 147 1059 157 1049 162 1034 166 1010 165 1000 162 986 154 977 146 968 134 962 122 957 103 957 93 956 92 957 75 962 56 968 44 972 38 986 24 1000 16ZM181 3 167 7 161 10 154 15 146 24 143 30 140 41 140 51 142 60 147 69 155 77 164 83 182 91 193 94 213 102 227 111 234 118 238 127 239 139 237 147 233 154 222 162 208 166 185 166 170 162 162 157 155 150 152 145 149 135 149 131 134 131 134 138 139 150 144 157 152 164 161 169 172 173 181 175 188 175 189 176 214 175 228 171 238 166 249 156 255 146 258 135 258 122 256 113 251 104 237 91 218 81 186 70 172 63 165 58 158 49 157 35 161 26 167 20 176 15 187 12 206 12 217 15 223 18 232 27 235 33 236 39 251 39 251 35 245 23 236 14 226 8 218 5 202 2Z"/></svg></a>
+<button type="button" class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+<ul><li><a href="#servicio">Servicios</a></li><li><a href="#proceso">Cómo trabajamos</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#estudio">El estudio</a></li><li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hola@estudiobianco.cl&amp;su=Consulta%20desde%20la%20web" target="_blank" rel="noopener">Envíanos un mail</a></li></ul>
+<a class="btn lt" href="https://wa.me/56964313265?text=Hola%2C%20estoy%20abriendo%20mi%20consulta%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Conversemos</a></nav>
+<div class="mnav" id="mnav" hidden><ul><li><a href="#servicio">Servicios</a></li><li><a href="#cotiza">Cotiza tu proyecto</a></li><li><a href="#proceso">Cómo trabajamos</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#estudio">El estudio</a></li><li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hola@estudiobianco.cl&amp;su=Consulta%20desde%20la%20web" target="_blank" rel="noopener">Envíanos un mail</a></li></ul><a class="btn lt" href="https://wa.me/56964313265?text=Hola%2C%20estoy%20abriendo%20mi%20consulta%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Conversemos por WhatsApp</a></div>
+<p class="cap">Recepción · Baro Clinic</p>
+<div class="in">
+<h1><span class="eb">Diseño online de consultas médicas y dentales</span>Consultas que se ven bien y <em>cumplen la norma</em>.</h1>
+<div class="side"><p>Para consultas, salas de procedimientos y clínicas dentales en todo Chile.</p>
+<div class="hbtn"><a class="btn lt" href="#cotiza">Cotiza tu proyecto</a><a class="btn ln" href="https://wa.me/56964313265?text=Hola%2C%20quiero%20coordinar%20una%20videollamada%20para%20aclarar%20dudas%20antes%20de%20contratar" target="_blank" rel="noopener">Aclaramos tus dudas por videollamada</a></div></div>
+<ul class="hf">
+<li><b>100% online</b><span>Lo revisas a la hora que puedas, sin calzar reuniones</span></li>
+<li><b>7 días hábiles</b><span>Desde que partimos hasta que recibes tu diseño</span></li>
+<li><b>Desde $800.000</b><span>+ impuestos</span></li>
+</ul>
+</div>
+</header>
+
+<style>
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,6vw,110px);align-items:end}
+.intro h2{font-size:clamp(30px,3.6vw,48px)}
+.intro p{color:var(--ink2);font-size:18px;max-width:42ch}
+@media(max-width:860px){.intro .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band intro"><div class="wrap">
+<h2>Una consulta bonita y un recinto que pasa la fiscalización rara vez van juntos. Nosotros los diseñamos así desde el plano.</h2>
+<p>Nos cuentas qué vas a hacer en tu consulta. Nosotros resolvemos la distribución, los materiales y lo que pide la Seremi, para que partas con el pie derecho y no tengas que rehacer nada.</p>
+</div></section>
+
+<style>
+.svc{background:var(--lino)}
+.types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--ink)}
+.types article{padding:28px 28px 8px 0}
+.types article+article{padding-left:28px;border-left:1px solid var(--rule)}
+.types h3{font-size:clamp(26px,2.4vw,32px);font-weight:300;margin-bottom:12px}
+.types p{color:var(--ink2);font-size:16px}
+.price{margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:end;background:var(--cafe);color:#F4F1EC;padding:clamp(26px,3vw,44px)}
+.price .pq{display:grid;gap:10px}
+.price small{display:block;font-size:15px;color:rgba(244,241,236,.85);margin-bottom:6px}
+.price strong{display:block;font-family:Fraunces,serif;font-weight:300;font-size:clamp(32px,3.6vw,48px);line-height:1.05}
+.price p{grid-column:1/-1;color:rgba(244,241,236,.8);font-size:15px;max-width:70ch}
+@media(max-width:860px){.types{grid-template-columns:minmax(0,1fr)}.types article,.types article+article{padding:22px 0;border-left:0;border-bottom:1px solid var(--rule)}.price{grid-template-columns:minmax(0,1fr)}.price .btn{justify-self:start}}
+</style>
+<section class="band svc" id="servicio"><div class="wrap">
+<h2>¿Qué tipo de consulta estás abriendo?</h2>
+<div class="types">
+<article><h3>Consulta</h3><p>Medicina general, psicología, nutrición y especialidades sin procedimientos.</p></article>
+<article><h3>Sala de procedimientos</h3><p>Dermatología, ginecología, estética médica y otras especialidades con procedimientos.</p></article>
+<article><h3>Clínica dental</h3><p>Hasta 2 boxes, con esterilización y espacio para rayos X.</p></article>
+</div>
+
+
+<style>
+.cmp{margin-top:clamp(40px,5vw,72px)}
+.cmp h3{font-size:clamp(26px,2.6vw,34px);font-weight:300;margin-bottom:20px}
+.tw{overflow-x:auto}
+.cmp table{width:100%;border-collapse:collapse;min-width:560px;font-size:15px;table-layout:fixed}
+.cmp col.a{width:34%}
+.cmp thead th{text-align:center;vertical-align:bottom;padding:0 12px 16px;font-weight:400}
+.cmp thead th:first-child{text-align:left;padding-left:0}
+.cmp thead b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:22px;color:var(--ink);line-height:1.15}
+.cmp thead span{display:block;font-size:14px;color:var(--ink2);margin-top:4px;white-space:nowrap}
+.cmp tbody th{text-align:left;font-weight:300;padding:12px 12px 12px 0;color:var(--ink)}
+.cmp td{text-align:center;padding:12px;border-top:1px solid var(--rule)}
+.cmp tbody th{border-top:1px solid var(--rule)}
+.cmp .hl{background:color-mix(in srgb,var(--acc) 10%,transparent)}
+.cmp thead .hl{background:color-mix(in srgb,var(--acc) 10%,transparent);padding-top:16px}
+.ok{width:20px;height:20px;color:var(--acc);display:inline-block;vertical-align:middle}
+.x{width:16px;height:16px;color:color-mix(in srgb,var(--taupe) 70%,transparent);display:inline-block;vertical-align:middle}
+.tx{font-size:14px}
+.cmp .cap{margin-top:14px}
+@media(max-width:600px){.cmp table{font-size:14px}.cmp thead b{font-size:18px}}
+</style>
+<div class="cmp" hidden>
+<h3>Qué incluye cada servicio</h3>
+<div class="tw"><table><colgroup><col class="a"><col><col><col></colgroup>
+<thead><tr><th></th><th><b>Online · consulta</b><span>Sin procedimientos</span></th><th class="hl"><b>Online · procedimientos o dental</b><span>Hasta 2 salas o boxes</span></th><th><b>Proyecto integral</b><span>Presencial y online</span></th></tr></thead>
+<tbody><tr><th scope="row">Distribución según la norma sanitaria</th><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td class="hl"><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Diseño, paleta de materiales y terminaciones</th><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td class="hl"><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Render de los espacios principales</th><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td class="hl"><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Diseño de muebles a medida</th><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td class="hl"><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Iluminación</th><td><span class="tx">Propuesta básica</span></td><td class="hl"><span class="tx">Propuesta básica</span></td><td><span class="tx">Detallada</span></td></tr><tr><th scope="row">Especificaciones para tu contratista</th><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td class="hl"><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Lista de compras</th><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td class="hl"><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Esterilización, residuos y área limpia y sucia</th><td><svg class="x" viewBox="0 0 20 20" aria-label="No incluye"><path d="M6 6l8 8M14 6l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td><td class="hl"><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Video que explica el diseño</th><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td class="hl"><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Rondas de ajustes</th><td><span class="tx">1</span></td><td class="hl"><span class="tx">1</span></td><td><span class="tx">2</span></td></tr><tr><th scope="row">Levantamiento y medición en terreno</th><td><span class="tx">Opcional, se cobra aparte</span></td><td class="hl"><span class="tx">Opcional, se cobra aparte</span></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Seguimiento de fabricación e instalación de muebles</th><td><svg class="x" viewBox="0 0 20 20" aria-label="No incluye"><path d="M6 6l8 8M14 6l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td><td class="hl"><svg class="x" viewBox="0 0 20 20" aria-label="No incluye"><path d="M6 6l8 8M14 6l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Soporte para dudas y soluciones en obra</th><td><svg class="x" viewBox="0 0 20 20" aria-label="No incluye"><path d="M6 6l8 8M14 6l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td><td class="hl"><svg class="x" viewBox="0 0 20 20" aria-label="No incluye"><path d="M6 6l8 8M14 6l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Gestión con contratista, seguimiento y supervisión</th><td><svg class="x" viewBox="0 0 20 20" aria-label="No incluye"><path d="M6 6l8 8M14 6l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td><td class="hl"><svg class="x" viewBox="0 0 20 20" aria-label="No incluye"><path d="M6 6l8 8M14 6l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td><td><svg class="ok" viewBox="0 0 20 20" aria-label="Incluye"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></td></tr><tr><th scope="row">Trámite ante la Seremi</th><td><svg class="x" viewBox="0 0 20 20" aria-label="No incluye"><path d="M6 6l8 8M14 6l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td><td class="hl"><svg class="x" viewBox="0 0 20 20" aria-label="No incluye"><path d="M6 6l8 8M14 6l-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td><td><span class="tx">Opcional</span></td></tr><tr><th scope="row">Entrega del diseño</th><td><span class="tx">7 días hábiles</span></td><td class="hl"><span class="tx">7 días hábiles</span></td><td><span class="tx">Según el proyecto</span></td></tr></tbody>
+</table></div>
+<p class="cap">El servicio online es una guía de diseño referencial: tu contratista verifica las medidas en obra. Desde 3 salas o boxes, cotizamos a medida.</p>
+</div>
+
+<style>
+.cot{margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--bg);border:1px solid var(--rule)}
+.cot .q{padding:clamp(22px,3vw,40px)}
+.cot h3{font-size:clamp(28px,3vw,38px);font-weight:300}
+.cot .sub{color:var(--ink2);margin:8px 0 26px;font-size:16px}
+.cot fieldset{border:0;margin:0 0 22px;padding:0}
+.cot legend,.cot label{display:block;padding:0;font-size:14px;color:var(--ink2);margin-bottom:9px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font:400 15px/1.3 "DM Sans",sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer;text-align:left}
+.opts button:hover{border-color:var(--ink)}
+.opts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.opts button:focus-visible,.cot input:focus-visible,.cot textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.cot input,.cot textarea{width:100%;font:300 16px/1.4 "DM Sans",sans-serif;padding:12px 14px;border:1px solid var(--rule);border-radius:6px;background:#fff;color:#2A2825}
+.cot textarea{min-height:76px;resize:vertical}
+.cot .alt{display:inline-block;margin-top:22px;font-size:15px;color:var(--ink)}
+.que{margin-top:28px;padding-top:22px;border-top:1px solid var(--rule)}.que h4{font:500 14px/1.3 "DM Sans",sans-serif;margin:0 0 10px;color:var(--ink)}.que p{font-size:15px;color:var(--ink2);margin:0 0 10px;max-width:52ch}
+.res{background:var(--cafe);color:#F4F1EC;padding:clamp(22px,3vw,40px)}
+.res small{font-size:14px;color:rgba(244,241,236,.8)}
+.res strong{display:block;font-family:Fraunces,serif;font-weight:300;font-size:clamp(42px,5vw,64px);line-height:1;margin:10px 0 6px;white-space:nowrap}
+.res .pl{display:flex;justify-content:space-between;gap:16px;margin-top:20px;padding:12px 0;border-block:1px solid rgba(244,241,236,.3);font-size:15px}
+.res h4{font:500 14px/1.3 "DM Sans",sans-serif;margin:20px 0 8px;color:#fff}
+.res ul{list-style:none;margin:0;padding:0;font-size:15px;color:rgba(244,241,236,.9)}
+.res li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;padding:3px 0}
+.res li svg{width:14px;height:14px;margin-top:5px}
+.rcasa{margin-top:20px;padding:14px 16px;border:1px solid rgba(244,241,236,.45);font-size:15px;line-height:1.5;color:#fff}
+.rnote{font-size:13px;line-height:1.5;color:rgba(244,241,236,.75);margin-top:10px}
+.send{margin-top:24px;padding-top:20px;border-top:1px solid rgba(244,241,236,.3)}
+.send label{color:rgba(244,241,236,.85)}
+.send .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.send .btn{border:0;cursor:pointer;font-family:inherit;margin-top:14px}
+.send .msg{font-size:14px;min-height:20px;margin-top:10px;color:#fff}
+.send .mini{font-size:13px;color:rgba(244,241,236,.7);margin-top:6px}
+@media(max-width:860px){.cot{grid-template-columns:minmax(0,1fr)}.send .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="cot" id="cotiza">
+<div class="q">
+<h3>Cotiza tu proyecto online</h3>
+<p class="sub">Cuatro preguntas y te mostramos el precio de inmediato.</p>
+<fieldset><legend>1. Qué tipo de consulta estás abriendo</legend><div class="opts" data-g="tipo">
+<button type="button" data-v="sin" aria-pressed="true">Consulta</button>
+<button type="button" data-v="con" aria-pressed="false">Consulta con sala de procedimientos</button>
+<button type="button" data-v="den" aria-pressed="false">Clínica dental</button>
+<button type="button" data-v="pab" aria-pressed="false">Pabellón de cirugía menor</button></div></fieldset>
+<fieldset id="fSalas"><legend id="lSalas">2. Cuántos boxes de consulta</legend><div class="opts" data-g="salas">
+<button type="button" data-v="1" aria-pressed="true">1</button>
+<button type="button" data-v="2" aria-pressed="false">2</button>
+<button type="button" data-v="3" aria-pressed="false">3 o más</button></div></fieldset>
+<fieldset><legend>3. Cómo está el local hoy</legend><div class="opts" data-g="local">
+<button type="button" data-v="hecho" aria-pressed="true">Con las salas ya construidas</button>
+<button type="button" data-v="libre" aria-pressed="false">Planta libre, sin divisiones</button>
+<button type="button" data-v="remo" aria-pressed="false">Con salas que hay que remodelar o demoler</button></div></fieldset>
+<fieldset><legend>4. Dónde está tu local</legend><div class="opts" data-g="lugar">
+<button type="button" data-v="of" aria-pressed="true">Edificio de oficinas o centro médico</button>
+<button type="button" data-v="com" aria-pressed="false">Local comercial</button>
+<button type="button" data-v="casa" aria-pressed="false">Casa</button></div></fieldset>
+<label for="cotMas">¿Algo más que debamos saber?</label>
+<textarea id="cotMas" placeholder="Por ejemplo: la ciudad, los metros del local o cuándo quieres abrir"></textarea>
+<a class="alt" href="https://wa.me/56964313265?text=Hola%2C%20necesito%20una%20cotizaci%C3%B3n%20personalizada" target="_blank" rel="noopener">¿Buscas algo distinto? Escríbenos para cotizar personalizadamente.</a>
+</div>
+<div class="res" aria-live="polite">
+<small>Tu cotización</small>
+<strong id="rPrice"></strong><small id="rTax"></small>
+<div class="pl"><span>Entrega del diseño</span><span id="rPlazo"></span></div>
+<div id="rLists"><h4>Incluye</h4><ul id="rInc"></ul>
+<h4>No incluye</h4><ul id="rNo"></ul>
+<h4>Antes de invertir, revisa</h4><ul id="rRev"></ul>
+<p class="rnote">Diseñamos sobre la información que nos envías. Revisar estos documentos es responsabilidad de cada cliente.</p></div>
+<p id="rMed" hidden style="margin:20px 0 0;font-size:16px;line-height:1.5;color:rgba(244,241,236,.92)">El alcance y los límites de este servicio dependen de tus necesidades y de los requerimientos de tu especialidad. Necesitamos evaluarlo contigo antes de darte un precio.</p>
+<p class="rcasa" id="rCasa" hidden>En casas y locales comerciales conversamos 10 minutos contigo antes de partir, para revisar lo que tu local necesita.</p>
+<form class="send" id="cotForm" novalidate>
+<label id="cotLab">Envíame esta cotización con los detalles del servicio</label>
+<div class="two"><input id="cotMail" type="email" autocomplete="email" inputmode="email" placeholder="Tu correo" aria-label="Tu correo"><input id="cotTel" type="tel" autocomplete="tel" inputmode="tel" placeholder="Tu WhatsApp" aria-label="Tu WhatsApp"></div>
+<button class="btn lt" type="submit" id="cotBtn">Enviarme la cotización</button>
+<p class="msg" id="cotMsg" role="status"></p>
+<p class="mini">Basta con uno de los dos. Los usamos solo para responderte.</p>
+</form>
+</div>
+</div>
+</div></section>
+
+<style>
+.proc{background:var(--pet);color:#EEF3F5}
+.proc h2{color:#fff}
+.proc .lead{color:rgba(238,243,245,.82);margin-top:16px;max-width:52ch;font-size:18px}
+.tl{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr);gap:0 28px;margin-top:clamp(36px,5vw,56px)}
+.tl .steps em{font-size:clamp(22px,2.1vw,30px)}
+.tl .steps li{padding-right:12px}.tl .steps li+li{padding-left:12px}
+.tl .steps span{font-size:14px;line-height:1.5;display:block}
+@media(max-width:1100px){.tl{grid-template-columns:minmax(0,1fr)}.tl>div+div{margin-top:36px}}
+.sgrp{margin:0 0 12px;font:500 13px/1.3 "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.steps.s4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none;border-top:1px solid rgba(255,255,255,.35)}
+.steps li{padding:24px 18px 0 0}
+.steps li+li{padding-left:18px;border-left:1px solid rgba(255,255,255,.2)}
+.steps em{display:block;font-style:normal;font-family:Fraunces,serif;font-size:clamp(30px,3vw,40px);line-height:1;color:#fff;margin-bottom:14px;white-space:nowrap}
+.steps b{display:block;color:#fff;font-weight:400;margin-bottom:4px}
+.steps span{font-size:15px;color:rgba(238,243,245,.8)}
+.fine{margin-top:clamp(36px,4vw,56px);font-size:14px;color:rgba(238,243,245,.72);max-width:80ch}
+@media(max-width:860px){.steps,.steps.s4{grid-template-columns:minmax(0,1fr)}.steps li,.steps li+li{padding:20px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.2)}}
+</style>
+<style>
+.pp{margin-top:clamp(26px,4vw,44px);max-width:760px}
+.ppl{list-style:none;margin:0;padding:0;position:relative;min-height:170px;overflow:hidden;border-top:1px solid rgba(255,255,255,.35)}
+.ppl li{position:absolute;inset:0 0 auto 0;padding-top:22px;opacity:0;transform:translateX(24px);transition:opacity .45s,transform .45s;pointer-events:none}
+.ppl li.on{position:relative;opacity:1;transform:none;pointer-events:auto}
+.ppl li.out{transform:translateX(-24px)}
+.ppl em{display:block;font-style:normal;font-family:Fraunces,serif;font-weight:300;font-size:clamp(40px,5vw,64px);line-height:1;color:#fff}
+.ppl b{display:block;color:#fff;font-weight:400;font-size:clamp(18px,1.6vw,22px);margin-top:14px}
+.ppl span{display:block;font-size:15px;line-height:1.5;color:rgba(238,243,245,.82);margin-top:6px;max-width:46ch}
+.ppc{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px}
+.ppd{display:flex;gap:7px}
+.ppd button{width:9px;height:9px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:transparent;cursor:pointer}
+.ppd button[aria-current]{background:#fff;width:26px;border-radius:5px;transition:width .3s}
+.ppd button.done{background:rgba(255,255,255,.55)}
+.ppn{display:flex;gap:8px}
+.ppb{width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.ppb:disabled{opacity:.3;cursor:default}
+.ppb.nx{background:#fff;color:var(--pet);border-color:#fff;animation:ppPulse 1.6s ease-in-out infinite}
+.ppb.nx:disabled{animation:none}
+@keyframes ppPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.55);transform:translateX(0)}50%{box-shadow:0 0 0 10px rgba(255,255,255,0);transform:translateX(3px)}}
+@media(max-width:860px){.ppl{min-height:150px}.ppl em{font-size:38px}.ppl b{font-size:17px;margin-top:10px}.ppl span{font-size:14px}.ppb{width:46px;height:46px}}
+</style>
+
+<section class="band proc" id="proceso"><div class="wrap">
+<h2>Cómo trabajamos</h2>
+<p class="lead">Una guía de diseño que sienta las bases del desarrollo de tu proyecto. Este servicio está pensado para profesionales que necesitan una guía normativa y estética de forma rápida.</p>
+<p class="lead" style="margin-top:10px">Todo a distancia y a tu ritmo. No tienes que calzar reuniones con tu agenda de pacientes.</p>
+<div class="pp" id="pp">
+<p class="sgrp" id="ppGrp">Antes de partir</p>
+<ol class="ppl" aria-live="polite"><li data-g="Antes de partir" class="on"><em>Inicio</em><b>Contratas el servicio</b><span>Pagas el servicio y te enviamos el cuestionario.</span></li><li data-g="Antes de partir"><em>20 min</em><b>Respondes el cuestionario</b><span>Por escrito o con audios.</span></li><li data-g="Antes de partir"><em>Tu plano</em><b>Nos envías la información</b><span>Un plano, un video del recorrido y fotos del espacio que necesitas desarrollar.</span></li><li data-g="Tus 7 días hábiles"><em>Día 1</em><b>Partimos</b><span>El día hábil siguiente a recibir tu información completa.</span></li><li data-g="Tus 7 días hábiles"><em>Día 3</em><b>Anteproyecto en video</b><span>La distribución y el diseño general, pensados para tu espacio, tus necesidades y tus preferencias.</span></li><li data-g="Tus 7 días hábiles"><em>Días 3 y 4</em><b>Tu ajuste</b><span>Nos cuentas por escrito si quieres ajustar algo.</span></li><li data-g="Tus 7 días hábiles"><em>Día 7</em><b>Proyecto final</b><span>Recibes la guía y los planos de tu proyecto en PDF, con un video que los explica.</span></li></ol>
+<div class="ppc"><div class="ppd" id="ppDots"><button type="button" aria-label="Paso 1" aria-current="step"></button><button type="button" aria-label="Paso 2"></button><button type="button" aria-label="Paso 3"></button><button type="button" aria-label="Paso 4"></button><button type="button" aria-label="Paso 5"></button><button type="button" aria-label="Paso 6"></button><button type="button" aria-label="Paso 7"></button></div>
+<div class="ppn"><button type="button" class="ppb" id="ppPrev" aria-label="Paso anterior">←</button><button type="button" class="ppb nx" id="ppNext" aria-label="Paso siguiente">→</button></div></div>
+</div>
+<p class="fine">Partimos el día hábil siguiente a recibir tu información completa, y desde ahí son siete días hábiles. Diseñamos según la normativa sanitaria vigente y los requerimientos de tu especialidad, y te orientamos en lo que necesites. Tu contratista verifica las medidas en obra y la aprobación depende de la Seremi de tu región.</p>
+</div></section>
+
+<style>
+.ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.gnav{display:flex;gap:8px}
+.gnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.gnav button:hover{background:var(--ink);color:var(--bg)}
+.car{display:flex;gap:clamp(12px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;margin-top:clamp(28px,4vw,48px);padding:0 max(5vw,16px) 12px;scrollbar-width:thin}
+.car figure{position:relative;flex:0 0 min(31%,520px);margin:0;scroll-snap-align:start;aspect-ratio:4/5;background:#2A2825;overflow:hidden}
+.car img{width:100%;height:100%;object-fit:cover}
+.car figcaption{position:absolute;inset:auto 0 0 0;padding:clamp(18px,2vw,28px);color:#fff;background:linear-gradient(180deg,rgba(20,18,16,0),rgba(20,18,16,.78))}
+.car figcaption b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:clamp(24px,2.2vw,34px);line-height:1.1;letter-spacing:-.02em}
+.car figcaption span{font-size:15px;opacity:.9}
+.car .tag{position:absolute;top:clamp(14px,2vw,24px);left:clamp(14px,2vw,24px);background:#fff;color:#2A2825;font-size:13px;padding:6px 12px;border-radius:999px}
+.gfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:18px}
+@media(max-width:1000px){.car figure{flex-basis:46%}}
+@media(max-width:700px){.car figure{aspect-ratio:4/5;flex-basis:84%}}
+</style>
+<section class="band" id="proyectos" style="padding-inline:0"><div class="wrap" style="max-width:none;padding-inline:max(5vw,16px)">
+<div class="ghead"><h2>Proyectos</h2><div class="gnav"><button type="button" id="gPrev" aria-label="Proyecto anterior">←</button><button type="button" id="gNext" aria-label="Proyecto siguiente">→</button></div></div></div>
+<div class="car" id="car" tabindex="0" aria-label="Galería de proyectos">
+<figure><img src="fotos/g01-consulta-medica.jpg" alt="Consulta médica con muro de listones de madera, repisas iluminadas y camilla" loading="lazy"><figcaption><b>Consulta médica</b></figcaption></figure>
+<figure><img src="fotos/g02-sala-procedimientos.jpg" alt="Sala de procedimientos con cajonera blanca y ventana" loading="lazy"><figcaption><b>Sala de procedimientos</b></figcaption></figure>
+<figure><img src="fotos/g03-sala-procedimientos-lavamanos.jpg" alt="Sala de procedimientos con doble lavamanos y muebles blancos" loading="lazy"><figcaption><b>Sala de procedimientos</b></figcaption></figure>
+<figure><img src="fotos/g04-recepcion.jpg" alt="Recepción con mesón curvo de listones de madera y muro tipo mármol" loading="lazy"><figcaption><b>Recepción</b></figcaption></figure>
+<figure><img src="fotos/g05-oficina.jpg" alt="Oficina con escritorio blanco, lámpara circular y sillas tapizadas" loading="lazy"><figcaption><b>Oficina</b></figcaption></figure>
+<figure><img src="fotos/g06-sala-espera.jpg" alt="Sala de espera con banqueta tapizada y planta junto al ventanal" loading="lazy"><figcaption><b>Sala de espera</b></figcaption></figure>
+<figure><img src="fotos/g07-box-dental.jpg" alt="Box dental con muebles blancos y altos de madera" loading="lazy"><figcaption><b>Box dental</b></figcaption></figure>
+<figure><img src="fotos/g08-recepcion-general.jpg" alt="Recepción con sofás modulares y muro de listones de madera" loading="lazy"><figcaption><b>Recepción</b></figcaption></figure>
+<figure><img src="fotos/g09-bano.jpg" alt="Baño con papel mural, vanitorios de madera y espejos ovalados" loading="lazy"><figcaption><b>Baño</b></figcaption></figure>
+<figure><img src="fotos/g10-comedor.jpg" alt="Comedor del personal con mesa de madera y papel mural" loading="lazy"><figcaption><b>Comedor del personal</b></figcaption></figure>
+</div>
+<div class="wrap gfoot" style="max-width:none;padding-inline:max(5vw,16px)"><p class="cap">Fotografías de proyectos terminados del estudio.</p><a class="btn ln" href="https://www.instagram.com/estudio_bianco/" target="_blank" rel="noopener">Ver más en Instagram</a></div>
+</section>
+<script>{const c=document.getElementById('car');const go=d=>c.scrollBy({left:d*c.clientWidth*.86,behavior:'smooth'});document.getElementById('gPrev').addEventListener('click',()=>go(-1));document.getElementById('gNext').addEventListener('click',()=>go(1));c.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});}</script>
+
+<style>
+.norm .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:center}
+.norm ul{list-style:none;margin:0;padding:0}
+.norm .grp{margin-top:34px}
+.norm h3{font:500 13px/1.3 "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin:0 0 10px}
+.ph{display:grid;place-items:center;text-align:center;border:1px dashed currentColor;font-size:14px;line-height:1.5;opacity:.75;min-height:240px}
+.norm li{padding:11px 0;border-top:1px solid var(--rule);font-size:17px}
+.norm li:last-child{border-bottom:1px solid var(--rule)}
+.sheet{position:relative;aspect-ratio:5/3.6;border:1px solid var(--ink);background:var(--bg)}
+.sheet svg{position:absolute;inset:0;width:100%;height:100%}
+.sheet text{font-family:"DM Sans",sans-serif;fill:var(--ink2);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.flow{stroke-dasharray:7 6;animation:fl 1.6s linear infinite}
+@keyframes fl{to{stroke-dashoffset:-26}}
+@media(max-width:860px){.norm .wrap{grid-template-columns:minmax(0,1fr)}.sheet{aspect-ratio:4/3.4}}
+</style>
+<section class="band norm" id="norma" style="background:var(--lino)"><div class="wrap">
+<div><h2>Consideramos todo antes de diseñar</h2>
+<ul style="margin-top:30px"><li>Los espacios que exige la norma sanitaria según los procedimientos que vas a realizar</li><li>Los requerimientos interiores de las zonas clínicas y de procedimientos</li><li>Tus equipos y lo que necesitan para funcionar</li><li>Un flujo de trabajo cómodo para ti, tu equipo y tus pacientes</li><li>Las necesidades que hemos visto en otros clientes de tu especialidad</li></ul>
+</div>
+</div></section>
+
+<style>
+.est{background:var(--taupe);color:#fff}
+.elab{font:500 13px/1.3 "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;opacity:.85}
+.est h2{font-size:clamp(30px,3.6vw,48px)}
+.est h2+p{margin-top:18px}
+.est .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,96px);align-items:center}
+.est h2{color:#fff}
+.est p{color:rgba(255,255,255,.88);font-size:18px;margin-top:18px;max-width:48ch}
+.facts{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid rgba(255,255,255,.5)}
+.facts div{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.3)}
+
+.facts strong{display:block;font-family:Fraunces,serif;font-weight:300;font-size:clamp(26px,2.6vw,34px);line-height:1.1}
+.facts span{font-size:14px;color:rgba(255,255,255,.82)}
+@media(max-width:860px){.est .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band est" id="estudio"><div class="wrap">
+<figure style="margin:0;aspect-ratio:4/5;overflow:hidden"><img src="fotos/retrato-ankel.jpg" alt="Ankel Rocha, directora de Estudio Bianco" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%"></figure>
+<div><p class="elab">Estudio Bianco</p><h2>Diseñamos espacios donde la norma sanitaria manda.</h2><p>Hemos diseñado consultas médicas, clínicas dentales e instalaciones de más de 2.900&nbsp;m² para la industria de alimentos, entre Chile y Colombia. En todos el orden es el mismo: primero la norma y el flujo de trabajo, después la estética. Nuestra especialidad son las consultas médicas y las clínicas.</p>
+</div>
+</div></section>
+
+<style>
+.resi .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px}
+.resi h2{font-size:clamp(26px,3vw,38px)}
+.resi p{color:var(--ink2);margin-top:6px}
+</style>
+<section class="band resi" style="padding-block:clamp(40px,5vw,72px)"><div class="wrap">
+<div><h2>¿Buscas diseño para tu casa?</h2><p>Los proyectos residenciales los muestra Ankel en su perfil.</p></div>
+<a class="btn ln" href="https://www.instagram.com/ankelrocha/" target="_blank" rel="noopener">Ver @ankelrocha</a>
+</div></section>
+
+<style>
+.foot{background:#2A2825;color:#EEE9E2}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:36px}
+.foot .logo{height:42px;color:#EEE9E2}
+.foot h2{color:#fff;margin-top:26px;font-size:clamp(32px,4vw,52px)}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px;color:#C4BCB1}
+.foot b{display:block;font-weight:400;color:#fff;margin-bottom:12px;font-size:15px}
+.foot .btn{margin-top:26px}
+.legal{grid-column:1/-1;padding-top:22px;border-top:1px solid #4A4540;font-size:13px;color:#A39A8E}
+@media(max-width:860px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot"><div class="wrap">
+<div><svg class="logo" viewBox="0 0 1120 438" role="img" aria-label="Estudio Bianco"><path fill="currentColor" fill-rule="evenodd" d="M350 243 270 432 281 432 295 399 306 376 399 376 425 432 451 432 363 243ZM350 273 352 274 356 282 356 284 370 312 376 327 390 355 390 357 394 364 393 365 311 365 310 364 325 331 327 324 348 275ZM194 243 193 244 193 432 217 432 217 243ZM3 243 3 432 81 432 97 429 108 425 116 420 127 409 131 402 135 388 135 369 129 354 122 346 115 341 100 335 90 333 83 333 78 331 79 330 90 329 104 323 117 311 121 305 124 297 125 285 124 284 124 278 119 266 109 255 95 247 84 244 78 244 77 243ZM27 338 28 337 65 337 82 341 93 347 104 359 109 372 109 379 110 380 109 390 107 397 103 404 94 413 79 420 74 421 28 421 27 420ZM27 255 28 254 67 254 79 257 90 264 98 275 100 282 100 296 98 303 94 310 83 320 68 326 28 326 27 325ZM979 244 960 252 943 264 930 278 919 296 914 310 910 331 911 352 918 376 930 397 944 412 958 422 972 429 985 433 990 433 997 435 1024 435 1025 434 1038 433 1054 428 1068 421 1081 412 1093 400 1101 389 1108 376 1115 355 1116 340 1117 339 1116 325 1110 303 1103 289 1094 276 1083 265 1074 258 1056 248 1051 247 1048 245 1024 240 999 240ZM1003 251 1021 251 1022 252 1032 253 1052 262 1059 267 1072 280 1079 290 1088 311 1091 327 1091 348 1090 349 1089 360 1085 373 1076 390 1068 400 1054 412 1041 419 1023 424 1002 424 992 422 974 414 967 409 955 397 948 387 940 369 936 350 937 318 941 303 952 282 966 267 976 260 989 254ZM767 246 749 254 736 263 721 279 711 297 705 320 704 341 705 342 705 352 708 366 712 378 718 390 729 405 743 417 761 427 781 433 793 434 794 435 832 434 857 427 875 418 890 405 883 398 866 411 852 418 843 421 827 423 826 424 808 424 787 420 775 415 760 405 750 395 741 382 741 380 736 371 731 354 731 347 730 346 731 317 736 300 740 291 750 277 763 265 777 257 792 252 820 251 830 253 847 260 853 264 863 274 867 282 886 282 878 268 868 257 861 252 842 244 829 241 821 241 820 240 798 240 797 241 783 242ZM493 240 493 432 504 432 504 288 506 287 618 398 657 435 657 243 646 243 646 387 644 388ZM856 5 856 173 877 173 877 5ZM658 5 658 173 726 173 727 172 733 172 753 166 773 154 785 142 793 130 800 114 803 99 803 78 802 77 801 67 796 53 786 37 769 21 759 15 744 9 723 5ZM680 15 719 15 737 20 750 27 764 40 769 47 775 59 780 78 780 100 775 120 765 137 753 149 738 158 719 163 680 163 679 162 679 16ZM467 5 467 120 468 121 468 128 470 137 478 153 487 162 496 168 509 173 518 175 526 175 527 176 553 175 566 171 577 165 588 155 594 146 599 133 601 123 601 5 591 5 591 123 588 135 582 146 571 157 562 162 546 166 527 166 519 164 511 160 504 155 496 147 490 136 488 128 488 5ZM286 5 286 17 349 17 350 18 350 173 371 173 371 19 373 17 436 17 436 5ZM2 5 2 173 110 173 111 172 111 161 25 161 23 159 23 90 24 89 98 89 98 79 25 79 23 77 23 19 25 17 111 17 111 5ZM997 5 988 8 967 20 957 29 947 42 940 56 934 80 934 98 939 119 945 132 953 144 965 156 973 162 988 170 1001 174 1014 175 1015 176 1041 175 1060 170 1073 164 1086 155 1103 136 1111 121 1117 100 1117 78 1112 59 1105 45 1098 35 1086 23 1078 17 1063 9 1047 4 1034 3 1033 2 1015 2 1014 3 1007 3ZM1015 12 1040 13 1059 21 1072 31 1079 39 1088 54 1092 65 1095 81 1095 96 1094 97 1094 104 1092 113 1088 124 1079 139 1072 147 1059 157 1049 162 1034 166 1010 165 1000 162 986 154 977 146 968 134 962 122 957 103 957 93 956 92 957 75 962 56 968 44 972 38 986 24 1000 16ZM181 3 167 7 161 10 154 15 146 24 143 30 140 41 140 51 142 60 147 69 155 77 164 83 182 91 193 94 213 102 227 111 234 118 238 127 239 139 237 147 233 154 222 162 208 166 185 166 170 162 162 157 155 150 152 145 149 135 149 131 134 131 134 138 139 150 144 157 152 164 161 169 172 173 181 175 188 175 189 176 214 175 228 171 238 166 249 156 255 146 258 135 258 122 256 113 251 104 237 91 218 81 186 70 172 63 165 58 158 49 157 35 161 26 167 20 176 15 187 12 206 12 217 15 223 18 232 27 235 33 236 39 251 39 251 35 245 23 236 14 226 8 218 5 202 2Z"/></svg><h2>Conversemos sobre tu consulta.</h2><a class="btn lt" href="https://wa.me/56964313265?text=Hola%2C%20estoy%20abriendo%20mi%20consulta%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></div>
+<div><b>Contacto</b><ul><li>WhatsApp +56 9 6431 3265</li><li>hola@estudiobianco.cl</li><li>Talca, Región del Maule</li></ul></div>
+<div><b>Instagram</b><ul><li><a href="https://www.instagram.com/estudio_bianco/" target="_blank" rel="noopener">@estudio_bianco</a></li><li><a href="https://www.instagram.com/ankelrocha/" target="_blank" rel="noopener">@ankelrocha</a></li></ul></div>
+<p class="legal">© Estudio Bianco 2026. Fotografías y renders de proyectos del estudio. El diseño se entrega como guía referencial; los requisitos exactos dependen del procedimiento y de la Seremi de cada región.</p>
+</div></footer>
+
+<script>
+{
+const st={tipo:'sin',salas:'1',local:'hecho',lugar:'of'};
+const $=id=>document.getElementById(id);
+const Y='<svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+const X='<svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+const li=(a,ic)=>a.map(t=>'<li>'+ic+'<span>'+t+'</span></li>').join('');
+const calc=()=>{
+ const libre=st.local==='libre',con=st.tipo!=='sin',n=Number(st.salas);
+ $('lSalas').textContent=st.tipo==='den'?'2. Cuántos boxes dentales':st.tipo==='con'?'2. Cuántas salas de procedimientos':'2. Cuántos boxes de consulta';
+ $('fSalas').hidden=st.tipo==='pab';
+ const medida=st.tipo==='pab'||st.local==='remo'||n>=3||(st.tipo==='sin'&&n>=2);
+ const inc=[libre?'Distribución desde cero según la normativa sanitaria vigente':'Distribución según la normativa sanitaria vigente','Diseño, materiales y render','Diseño de muebles a medida','Propuesta básica de iluminación','Especificaciones y lista de compras','Video que explica el diseño y 1 ronda de ajustes','Paso a paso de los trámites que siguen: Dirección de Obras, patente y Seremi'];
+ if(con)inc.splice(1,0,'Esterilización, residuos y área limpia y sucia');
+ $('rInc').innerHTML=li(inc,Y);
+ $('rNo').innerHTML=li(['Ingreso a la Dirección de Obras y autorización de la Seremi','Cambios posteriores a la entrega del diseño','Seguimiento ni supervisión de la obra','Levantamiento en terreno (opcional, se cobra aparte)'],X);
+ $('rCasa').hidden=st.lugar==='of';
+ $('rLists').hidden=medida;$('rMed').hidden=!medida;
+ $('cotLab').textContent=medida?'Déjanos tu correo o tu WhatsApp y te escribimos para evaluarlo':'Envíame esta cotización con los detalles del servicio';
+ $('cotBtn').textContent=medida?'Quiero una cotización personalizada':'Enviarme la cotización';
+ $('rRev').innerHTML=li(['Que la zona permita uso de salud. Lo dice el certificado de informaciones previas de tu municipalidad','Que el local tenga recepción final y que lo construido coincida con ella','Si arriendas, que el dueño autorice el uso y las obras'],'<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="3" fill="currentColor"/></svg>');
+ if(medida){
+  $('rPrice').textContent='A medida';
+  $('rTax').textContent=st.tipo==='pab'?'El pabellón tiene exigencias propias. Lo revisamos contigo.':st.local==='remo'?'Si hay que remodelar o demoler, revisamos tu local antes de darte un valor.':st.tipo==='sin'&&n===2?'Con más de un box de consulta revisamos tu caso antes de darte un valor.':'Con 3 o más salas o boxes revisamos tu caso antes de darte un valor.';
+  $('rPlazo').textContent='Según el proyecto';return;
+ }
+ const P={sin:[800000],con:[1500000,2000000],den:[1500000,2500000]};
+ const total=P[st.tipo][n-1];
+ $('rPrice').textContent='$'+total.toLocaleString('es-CL');
+ $('rTax').textContent='+ impuestos';
+ $('rPlazo').textContent='7 días hábiles';
+};
+document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+ st[g.dataset.g]=b.dataset.v;calc();
+}));
+$('cotForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const m=$('cotMail').value.trim(),t=$('cotTel').value.replace(/\D/g,'');
+ const okM=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m),okT=t.length>=8;
+ if(!okM&&!okT){$('cotMsg').textContent='Escribe tu correo o tu WhatsApp para enviártela.';return;}
+ $('cotMsg').textContent='Borrador: el envío se conecta al publicar el sitio.';
+});
+calc();
+}
+</script>
+<script>
+{
+const s=document.getElementById('planSvg');
+const rooms=[[0,0,34,36,'Sala de espera',0],[0,36,34,24,'Recepción',0],[34,0,22,28,'Box 1',1],[56,0,22,28,'Box 2',1],[78,0,22,28,'Esterilización',1],[34,40,22,20,'Baño accesible',0],[56,40,22,20,'Baño personal',0],[78,40,22,20,'Residuos',1]];
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const sm=W<520,m=sm?14:26,top=m,gw=W-2*m,gh=H-top-m-(sm?16:22);
+ const X=v=>m+v/100*gw,Y=v=>top+v/60*gh;
+ let o='';
+ for(const [x,y,w,h,n,c] of rooms){
+  o+=`<rect x="${X(x)}" y="${Y(y)}" width="${X(x+w)-X(x)}" height="${Y(y+h)-Y(y)}" fill="${c?'var(--lino)':'none'}" stroke="var(--ink)" stroke-width="1.4"/>`;
+  const fs=sm?9:12,l=sm&&n.length>11?n.split(' ')[0]:n;
+  o+=`<text x="${X(x+w/2)}" y="${Y(y)+fs+8}" font-size="${fs}" text-anchor="middle">${l.toUpperCase()}</text>`;
+ }
+ o+=`<rect x="${X(34)}" y="${Y(28)}" width="${X(100)-X(34)}" height="${Y(40)-Y(28)}" fill="none" stroke="var(--rule)" stroke-dasharray="3 4"/>`;
+ for(const bx of [34,56])o+=`<rect x="${X(bx+5)}" y="${Y(9)}" width="${X(bx+17)-X(bx+5)}" height="${Y(15)-Y(9)}" rx="3" fill="none" stroke="var(--taupe)"/><circle cx="${X(bx+3.5)}" cy="${Y(23)}" r="${sm?3:5}" fill="none" stroke="var(--acc)" stroke-width="1.5"/>`;
+ const p=[[45,20],[45,34],[86,34],[86,12],[95,12]];
+ o+=`<polyline class="flow" points="${p.map(([a,b])=>X(a)+','+Y(b)).join(' ')}" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linecap="round"/>`;
+ const e=p[p.length-1];o+=`<path d="M${X(e[0])-8} ${Y(e[1])-6} L${X(e[0])} ${Y(e[1])} L${X(e[0])-8} ${Y(e[1])+6}" fill="none" stroke="var(--acc)" stroke-width="2.5"/>`;
+ if(!sm)o+=`<text x="${X(87.5)}" y="${Y(25)}" font-size="12" style="fill:var(--acc)">sucio</text><text x="${X(95)}" y="${Y(17)}" font-size="12" text-anchor="end" style="fill:var(--acc)">limpio</text>`;
+ const cy=H-m+2;o+=`<line x1="${X(0)}" y1="${cy-8}" x2="${X(100)}" y2="${cy-8}" stroke="var(--taupe)"/><text x="${X(50)}" y="${cy-12}" font-size="${sm?9:11}" text-anchor="middle">sin escala</text>`;
+ s.innerHTML=o;
+};
+if(s){const ro=new ResizeObserver(draw);ro.observe(s);draw();}
+}
+</script>
+<script>
+{
+const mq=matchMedia('(max-width:860px)');
+const cot=document.getElementById('cotiza');
+if(cot&&mq.matches){
+ const order=['tipo','salas','local','lugar'];
+ const fs=g=>cot.querySelector('.opts[data-g="'+g+'"]').closest('fieldset');
+ const done=new Set();
+ const tail=[cot.querySelector('label[for="cotMas"]'),document.getElementById('cotMas'),cot.querySelector('.alt'),cot.querySelector('.res')];
+ cot.querySelectorAll('.opts button').forEach(b=>b.setAttribute('aria-pressed','false'));
+ const sync=()=>{
+  const tipoPab=cot.querySelector('.opts[data-g="tipo"] button[data-v="pab"]').getAttribute('aria-pressed')==='true';
+  let open=true;
+  for(const g of order){
+   const f=fs(g);
+   if(g==='salas'&&tipoPab){f.classList.add('step-hide');continue;}
+   if(open){if(f.classList.contains('step-hide')){f.classList.remove('step-hide');f.classList.add('step-new');}}
+   else f.classList.add('step-hide');
+   if(!done.has(g))open=false;
+  }
+  tail.forEach(el=>el&&el.classList.toggle('step-hide',!open));
+  return open;
+ };
+ order.forEach((g,i)=>{if(i>0)fs(g).classList.add('step-hide');});
+ tail.forEach(el=>el&&el.classList.add('step-hide'));
+ cot.addEventListener('click',e=>{
+  const b=e.target.closest('.opts button');if(!b)return;
+  const g=b.closest('.opts').dataset.g,first=!done.has(g);done.add(g);
+  const wasOpen=!cot.querySelector('.res').classList.contains('step-hide');
+  const nowOpen=sync();
+  if(first){
+   const nxt=nowOpen&&!wasOpen?cot.querySelector('.res'):cot.querySelector('fieldset.step-new:not(.step-hide)');
+   if(nxt){setTimeout(()=>nxt.scrollIntoView({behavior:'smooth',block:nowOpen&&!wasOpen?'start':'nearest'}),60);}
+   cot.querySelectorAll('fieldset.step-new').forEach(f=>setTimeout(()=>f.classList.remove('step-new'),400));
+  }
+ });
+}
+}
+</script>
+<style>
+/* Ajustes de compactación (todas las pantallas) */
+.tl .steps li+li{padding-left:18px}
+.norm .wrap{grid-template-columns:minmax(0,1fr)}
+.norm ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.norm li:last-child{border-bottom:0}
+.norm ul{border-bottom:1px solid var(--rule)}
+.car figcaption b{font-size:clamp(20px,1.8vw,26px)}
+/* Celular */
+@media(max-width:860px){
+ body{font-size:16px}
+ .band{padding:44px 18px}
+ h2{font-size:28px;line-height:1.1}
+ .intro h2{font-size:24px}
+ .intro p{font-size:15px}
+ /* tipos de consulta */
+ .svc h2{font-size:24px}
+ .types{margin-top:18px}
+ .types article,.types article+article{padding:12px 0}
+ .types h3{font-size:18px;margin-bottom:2px;font-weight:400}
+ .types p{font-size:14px;line-height:1.45}
+ /* cotizador */
+ .cot{margin-top:24px}
+ .cot .q{padding:18px 16px}
+ .cot h3{font-size:22px}
+ .cot .sub{font-size:14px;margin:4px 0 16px}
+ .cot fieldset{margin-bottom:16px}
+ .cot legend,.cot label{font-size:13px;margin-bottom:7px;color:var(--ink)}
+ .opts{gap:6px}
+ .opts button{font-size:13.5px;min-height:38px;padding:6px 13px}
+ .cot input,.cot textarea{font-size:16px;padding:10px 12px}
+ .cot textarea{min-height:60px}
+ .cot .alt{font-size:13.5px;margin-top:14px}
+ .cot fieldset.step-hide,.cot .step-hide{display:none}
+ .cot fieldset.step-new{animation:stepIn .35s ease}
+ @keyframes stepIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+ .res{padding:20px 16px}
+ .res small{font-size:12.5px}
+ .res strong{font-size:36px;margin:6px 0 2px}
+ .res .pl{margin-top:12px;padding:9px 0;font-size:13.5px}
+ .res h4{font-size:13px;margin:14px 0 6px}
+ .res ul{font-size:13.5px;line-height:1.45}
+ .res li{grid-template-columns:14px minmax(0,1fr);gap:7px;padding:2px 0}
+ .res li svg{width:12px;height:12px;margin-top:4px}
+ .rnote,.send .mini{font-size:12px}
+ .rcasa{font-size:13.5px;padding:10px 12px;margin-top:14px}
+ #rMed{font-size:14px!important}
+ .send{margin-top:16px;padding-top:14px}
+ .send label{color:rgba(244,241,236,.9)}
+ .foot ul li{overflow-wrap:anywhere}
+ .send .btn{width:100%;justify-content:center;min-height:46px;font-size:15px}
+ /* cómo trabajamos: línea de tiempo compacta y alineada */
+ .proc .lead{font-size:15px;margin-top:10px}
+ .tl{margin-top:24px}
+ .tl>div+div{margin-top:24px!important}
+ .sgrp{font-size:11.5px;margin-bottom:6px}
+ .steps,.steps.s4{grid-template-columns:minmax(0,1fr)}
+ .steps li,.steps li+li,.tl .steps li,.tl .steps li+li{display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:14px;padding:12px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.18)}
+ .steps em,.tl .steps em{grid-row:1/3;font-size:19px;margin:0;line-height:1.2;white-space:normal}
+ .steps b{font-size:15px;margin:0}
+ .steps span,.tl .steps span{font-size:13.5px;line-height:1.45}
+ .fine{font-size:12.5px;margin-top:20px}
+ /* proyectos */
+ .ghead h2{font-size:28px}
+ .gnav button{width:40px;height:40px}
+ .car{margin-top:18px}
+ .car figure{flex-basis:78%}
+ .car figcaption{padding:14px 14px}
+ .car figcaption b{font-size:18px}
+ .gfoot .btn{min-height:42px;font-size:14px;padding:0 18px}
+ /* consideramos todo */
+ .norm ul{grid-template-columns:minmax(0,1fr);margin-top:16px!important}
+ .norm li{font-size:14.5px;padding:9px 0;line-height:1.45}
+ /* estudio */
+ .est .wrap{gap:22px}
+ .est figure{width:62%;max-width:240px}
+ .elab{font-size:11.5px;margin-bottom:8px}
+ .est h2{font-size:24px}
+ .est p{font-size:14.5px;margin-top:12px}
+ /* casa */
+ .resi{padding-block:34px!important}
+ .resi .wrap{gap:14px}
+ .resi h2{font-size:22px}
+ .resi p{font-size:14px}
+ .resi .btn{min-height:42px;font-size:14px}
+ /* pie */
+ .foot .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}
+ .foot .wrap>div:first-child{grid-column:1/-1}
+ .foot .logo{height:30px}
+ .foot h2{font-size:24px;margin-top:16px}
+ .foot .btn{margin-top:16px;width:100%;justify-content:center;min-height:46px;font-size:15px}
+ .foot b{font-size:13px;margin-bottom:6px}
+ .foot ul{font-size:13.5px;gap:4px}
+ .legal{font-size:11.5px;padding-top:16px;line-height:1.5}
+}
+</style>
+<style>
+/* Galería más grande */
+.car figure{flex-basis:min(44%,640px)}
+.car figcaption{padding:16px 20px;background:linear-gradient(180deg,rgba(20,18,16,0),rgba(20,18,16,.6))}
+.car figcaption b{font-family:"DM Sans",sans-serif;font-weight:400;font-size:15px;letter-spacing:.02em}
+.gfoot{flex-direction:column;align-items:center;text-align:center}
+@media(max-width:1000px){.car figure{flex-basis:70%}}
+@media(max-width:860px){
+ .car{padding:0 14px 10px;gap:10px;scroll-padding-inline:14px}
+ .car figure{flex-basis:calc(100% - 28px);aspect-ratio:4/5}
+ .car figcaption b{font-size:14px}
+ .ghead{align-items:center}
+ /* pie centrado */
+ .foot .wrap>div:first-child{display:flex;flex-direction:column;align-items:center;text-align:center}
+ .foot .wrap>div:first-child .logo{margin:0 auto}
+ .foot .wrap>div:not(:first-child){text-align:center}
+ .foot .wrap>div:not(:first-child) ul{justify-items:center}
+ .legal{text-align:center}
+}
+</style>
+<script>
+{
+const pp=document.getElementById('pp');
+if(pp){
+ const L=[...pp.querySelectorAll('.ppl li')],D=[...pp.querySelectorAll('.ppd button')],P=document.getElementById('ppPrev'),N=document.getElementById('ppNext'),G=document.getElementById('ppGrp');
+ let i=0;
+ const go=n=>{if(n<0||n>=L.length||n===i)return;const f=n>i;L[i].classList.remove('on');if(f)L[i].classList.add('out');const old=L[i];setTimeout(()=>old.classList.remove('out'),450);
+  i=n;L[i].style.transform=f?'':'translateX(-24px)';requestAnimationFrame(()=>{L[i].style.transform='';L[i].classList.add('on');});
+  D.forEach((d,k)=>{d.toggleAttribute('aria-current',k===i);d.classList.toggle('done',k<i);});
+  P.disabled=i===0;N.disabled=i===L.length-1;G.textContent=L[i].dataset.g;};
+ P.disabled=true;
+ P.addEventListener('click',()=>go(i-1));N.addEventListener('click',()=>go(i+1));
+ D.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+ let x0=null;pp.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+ pp.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null;});
+}
+}
+</script><script>
+{
+const b=document.getElementById('burger'),m=document.getElementById('mnav'),nav=b&&b.closest('.nav');
+if(b&&m){
+ const set=o=>{b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');m.hidden=!o;nav.classList.toggle('open',o);document.body.style.overflow=o?'hidden':'';};
+ b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));
+ m.addEventListener('click',e=>{if(e.target.closest('a'))set(false);});
+ addEventListener('keydown',e=>{if(e.key==='Escape')set(false);});
+}
+}
+</script>
+</body>
+</html>
